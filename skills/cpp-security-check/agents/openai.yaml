@@ -1,0 +1,4 @@
+interface:
+  display_name: "C++ Security Check"
+  short_description: "Audit C/C++ code for security issues with scoped file list and guide."
+  default_prompt: "Use $cpp-security-check to audit the C++ code in this commit for memory and buffer safety."
